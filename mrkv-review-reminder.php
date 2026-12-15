@@ -7,6 +7,7 @@
  * Author: morkva
  * Text Domain: mrkv-review-reminder
  * Domain Path: /languages
+ * Requires PHP: 7.4
  * WC requires at least: 3.8
  * WC tested up to: 11.3
  * License: GPLv2 or later
